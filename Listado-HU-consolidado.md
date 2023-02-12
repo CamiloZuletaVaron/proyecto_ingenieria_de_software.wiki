@@ -22,7 +22,7 @@
 | Forma         | Las historias tienen la estructura adecuada  | Camilo Zuleta |
 | Completo      | El listado tiene las funcionalidades básicas para completar el proyecto | Camilo Zuleta |
 | Consistente   | El listado es consistente| Camilo Zuleta|
-| Independiente | Las historias son independientes | Camilo Zuleta Varon |
+| Independiente | Las historias son independientes | Camilo Zuleta|
 
 
 
