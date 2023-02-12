@@ -21,8 +21,8 @@
 |---------------|---------------------------------------------------|-----------------------|
 | Forma         | Las historias tienen la estructura adecuada  | Camilo Zuleta |
 | Completo      | El listado tiene las funcionalidades básicas para completar el proyecto | Camilo Zuleta |
-| Consistente   | El listado es consistente. Sin embargo, la HU005 en el para no explica realmente para que se hace esa historia de usuario | Camilo Zuleta|
-| Independiente | La historia HU012 no es independiente de la historia HU008, esta se podría incluir en la HU008 o se debe segregar la HU008 para que sea independiente de la HU012 | Camilo Zuleta Varon |
+| Consistente   | El listado es consistente. Sin embargo, la HU004 en el para no explica realmente para que se hace esa historia de usuario | Camilo Zuleta|
+| Independiente | La historia HU012 no es independiente de la historia HU007, esta se podría incluir en la HU007 o se debe segregar la HU007 para que sea independiente de la HU012 | Camilo Zuleta Varon |
 
 
 
