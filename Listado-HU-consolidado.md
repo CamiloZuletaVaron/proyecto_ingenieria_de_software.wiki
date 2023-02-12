@@ -3,7 +3,7 @@
 | Identificador     | Nombre                  | Descripción                                                                           | Responsable | 
 |-------------------|-------------------------|---------------------------------------------------------------------------------------|-------------|
 | [HU000](HU--000)| Ingresar a la aplicación|Como usuario quiero acceder a la aplicación con una clave maestra para asegurarme que solo yo puedo ver los elementos de seguridad  | Camilo Zuleta  |        
-| [HU001](HU--001)|Ver listado de elementos de seguridad|Como usuario quiero ver el listado de elementos de segurdad una vez me haya logueado en la aplicación para poder buscar rápidamente la información de mis secretos por su nombre y tipo | Camilo Zuleta   |    
+| [HU001](HU--001)|Ver listado de elementos de seguridad|Como usuario quiero ver el listado de elementos de seguridad una vez me haya logueado en la aplicación para poder buscar rápidamente la información de mis secretos por su nombre y tipo | Camilo Zuleta   |    
 | [HU002](HU--002)|Editar elemento de seguridad|Como usuario quiero poder editar el elemento guardado para cambiar cualquier atributo del elemento| Camilo Zuleta   |    
 | [HU003](HU--003)|Borrar el elemento de seguridad| Como usuario quiero borrar los elementos de seguridad para no acumular elementos que no voy a volver a utilizar| Camilo Zuleta   |    
 | [HU004](HU--004)|Ver clave del elemento de seguridad|Como usuario quiero ver la clave del elemento de seguridad si aplica para saber que claves favoritas tengo y cuales puedo usar en mis elementos de seguridad| Camilo Zuleta |   
