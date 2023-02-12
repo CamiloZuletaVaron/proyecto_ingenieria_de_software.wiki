@@ -1,6 +1,6 @@
 #### Modelo conceptual
 * [Modelo conceptual Camilo Zuleta](Modelo-conceptual-Camilo-Zuleta)
-* [Modelo conceptual consolidado](Modelo-conceptual)
+* [Modelo conceptual Consolidado](Modelo-conceptual)
 ------------
 ### Historias de usuario
 * [Listado de HU Camilo Zuleta](Listado-de-historias-Camilo-Zuleta)
