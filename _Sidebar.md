@@ -4,7 +4,7 @@
 ------------
 ### Historias de usuario
 * [Listado de HU Camilo Zuleta](Listado-de-historias-Camilo-Zuleta)
-* Listado de HU Consolidado
+* [Listado de HU Consolidado](Listado-HU-consolidado)
 ------------
 ### Diseño
 * Diseño UML de la solución
