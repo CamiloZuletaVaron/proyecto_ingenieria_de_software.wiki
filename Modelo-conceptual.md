@@ -1,7 +1,5 @@
 ## Modelo conceptual consolidado
 
-## Modelo conceptual
-
 ![class-diagram](https://user-images.githubusercontent.com/124641792/218328066-fda21d53-1aa6-41a1-b9a7-f7fa5ee6b0d6.png)
 
 | Concepto | Descripción       | Observaciones      |
