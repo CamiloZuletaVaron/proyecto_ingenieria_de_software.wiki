@@ -12,6 +12,7 @@
 | [HU009](HU<<AAA>>)|Borrar clave favorita|Como usuario quiero borrar claves que no utilice más para mantener el listado de claves actualizado|@Usuario| 
 | [HU010](HU<<AAA>>)|Crear nueva clave favorita|Como usuario quiero crear una nueva clave para incrementar las opciones del listado de claves|@Usuario| 
 | [HU011](HU<<AAA>>)|Generar clave segura|Como usuario quiero que el sistema genere una clave segura para evitar pensar en claves que cumplan con los requisitos de clave segura|@Usuario| 
+| [HU012](HU<<AAA>>)|Calcular el nivel de seguridad|Como usuario quiero que el sistema calcule el nivel de seguridad de la aplicación para conocer el estado general de seguridad de mis claves por cada tipo de elemento de seguridad|@Usuario| 
 
 
 
